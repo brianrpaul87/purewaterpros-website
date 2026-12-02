@@ -114,7 +114,7 @@ if (!$sent) {
 }
 
 if ($sent) {
-    header('Location: /thank-you.html', true, 303);
+    header('Location: /thank-you.html?submitted=1', true, 303);
 } else {
     header('Location: /?form=send#launch-request', true, 303);
 }
